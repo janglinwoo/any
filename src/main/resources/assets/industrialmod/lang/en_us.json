@@ -1,0 +1,9 @@
+{
+  "item.industrialmod.copper_ingot": "Copper Ingot",
+  "item.industrialmod.steel_ingot": "Steel Ingot",
+  "item.industrialmod.circuit": "Circuit",
+  "block.industrialmod.copper_ore": "Copper Ore",
+  "block.industrialmod.copper_block": "Copper Block",
+  "block.industrialmod.industrial_furnace": "Industrial Furnace",
+  "creativetab.industrial_tab": "Industrial Mod"
+}

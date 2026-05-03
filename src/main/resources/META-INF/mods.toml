@@ -1,0 +1,15 @@
+modLoader="javafxmod"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="industrialmod"
+version="1.0.0"
+displayName="Industrial Mod"
+logoFile="logo.png"
+logoBlur=true
+authors="YourName"
+description="""
+A Minecraft Forge mod that adds industrial machinery and automation features.
+Includes new materials, machines, and blocks for automation.
+"""

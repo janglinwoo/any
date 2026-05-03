@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.eclipse/
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+build/
+out/
+bin/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# Forge
+run/
+.mixin.out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+.idea/
+*.log
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+*.code-workspace
